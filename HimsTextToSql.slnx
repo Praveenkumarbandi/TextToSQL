@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/services/" />
+  <Folder Name="/services/src/">
+    <Project Path="services/src/Hims.TextToSql.Api/Hims.TextToSql.Api.csproj" />
+    <Project Path="services/src/Hims.TextToSql.Application/Hims.TextToSql.Application.csproj" />
+    <Project Path="services/src/Hims.TextToSql.Domain/Hims.TextToSql.Domain.csproj" />
+    <Project Path="services/src/Hims.TextToSql.Infrastructure/Hims.TextToSql.Infrastructure.csproj" />
+  </Folder>
+</Solution>
